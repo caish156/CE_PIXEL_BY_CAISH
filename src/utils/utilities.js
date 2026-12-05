@@ -360,9 +360,7 @@ async function readImageColourData() {
   // DEBUG
   // ==========================================================
 
-  console.log("🔴 Red Histogram:", histogram_r);
-  console.log("🟢 Green Histogram:", histogram_g);
-  console.log("🔵 Blue Histogram:", histogram_b);
+
 
 
   // ==========================================================
